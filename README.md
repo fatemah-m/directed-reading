@@ -76,22 +76,4 @@ Topics so far: stochastic optimal control, mean-field games, world models, reinf
 - Jensen's inequality comes up in the ELBO derivation — worth formalizing
 
 ---
-
-## Format for new entries
-
-When adding a new entry, use this structure:
-
-```
-### Title
-*Source — presenter or context*
-
-**The setup** — what problem does this address
-
-**The key insight** — the main idea in plain language
-
-**The method** — how it works technically
-
-**What this connects to** — links to other ideas, tools, or open questions
-```
-
 Topics queue: network theory, optimization, decision-making under uncertainty, additional RL
